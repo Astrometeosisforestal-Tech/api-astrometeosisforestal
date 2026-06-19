@@ -1,0 +1,16 @@
+{
+  "name": "api-astrometeosisforestal",
+  "version": "1.0.1",
+  "description": "API unificada para conectar Astrometeosisforestal con Blando AI incluyendo Threads",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
+
